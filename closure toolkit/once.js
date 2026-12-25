@@ -1,6 +1,6 @@
 function once(callback, result) {
-  return function fn() {
-    if (!result) result = callback();
+  return function fn(...args) {
+    if (!result) result = callback(...args);
     return result;
   };
 }
